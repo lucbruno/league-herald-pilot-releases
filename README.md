@@ -1,292 +1,292 @@
 <div align="center">
-<img src="docs/views/icon.png" width="112" height="112" alt="Icône de League Herald Pilot">
+<img src="docs/views/icon.png" width="112" height="112" alt="League Herald Pilot icon">
 
 # League Herald Pilot
 
-Un compagnon de bureau pour League of Legends sous Windows : il pilote ta sélection des champions, annonce la partie à voix haute, ajoute quelques aides en jeu et enregistre tes parties.
+A League of Legends desktop companion for Windows: it runs your champion select, calls the game out loud, adds a few in-game helpers and records your games.
 
-[![Télécharger](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-installateur%20Windows-c8aa6e?style=for-the-badge&labelColor=010a13)](https://github.com/lucbruno/league-herald-pilot-releases/releases/latest/download/League-Herald-Pilot-Setup.exe)
-[![Guide](https://img.shields.io/badge/Guide-utilisation-0ac8b9?style=for-the-badge&labelColor=010a13)](#utilisation)
-[![English](https://img.shields.io/badge/English-version-a09b8c?style=for-the-badge&labelColor=010a13)](README.en.md)
+[![Download](https://img.shields.io/badge/Download-Windows%20installer-c8aa6e?style=for-the-badge&labelColor=010a13)](https://github.com/lucbruno/league-herald-pilot-releases/releases/latest/download/League-Herald-Pilot-Setup.exe)
+[![Guide](https://img.shields.io/badge/Guide-how%20to%20use-0ac8b9?style=for-the-badge&labelColor=010a13)](#use)
+[![Français](https://img.shields.io/badge/Version-fran%C3%A7aise-a09b8c?style=for-the-badge&labelColor=010a13)](README.md)
 
 </div>
 
 ---
 
-Ce qu'elle fait, en six onglets :
+What it does, in six tabs:
 
-- **Pick & Ban** : acceptation de la file, une liste de picks et une liste de bans par rôle, les sorts d'invocateur de chaque pick, la bonne page de runes, des conseils de matchup.
-- **Assistance vocale** : une voix annonce le début de partie, l'arrivée des sbires et chaque objectif majeur avant son apparition. Tu peux mettre tes propres sons.
-- **Live** : les écarts d'or sur le tableau des scores (Tab), un suivi des sorts d'invocateur ennemis, et des minuteurs d'inhibiteurs et de buffs.
-- **Stats** : un tableau des 10 joueurs (rang, winrate, parties récentes) sur un raccourci, un rapport de fin de partie, et ton historique.
-- **Enregistrement** : enregistre chaque partie automatiquement, avec des chapitres à tes kills, tes morts et aux objectifs.
-- **Réglages** : langue, démarrage, clé API Riot, compte, export et import.
+- **Pick & Ban**: auto-accept, a pick list and a ban list for each role, summoner spells for each pick, the matching rune page, matchup tips.
+- **Voice assistance**: a voice reads out game start, minion spawns and every epic objective before it spawns. You can use your own sounds.
+- **Live**: gold differences on the Tab scoreboard, an enemy summoner-spell tracker, and inhibitor and buff timers.
+- **Stats**: a table of the 10 players (rank, winrate, recent games) on a hotkey, a post-game report, and your game history.
+- **Recording**: records every game automatically, with chapters at your kills, deaths and objectives.
+- **Settings**: language, startup, Riot API key, account, export and import.
 
-<img src="docs/views/fr/pickban.png" width="560" alt="Onglet Pick & Ban : listes de picks et de bans par rôle avec les sorts d'invocateur, et les réglages d'automatisation">
+<img src="docs/views/en/pickban.png" width="560" alt="Pick & Ban tab: per-role pick and ban lists with summoner spells, and the automation settings">
 
-Tout tourne sur ton PC. L'application ne parle qu'aux API locales officielles de Riot : le client League (LCU) pour la sélection des champions, et l'API Live Client Data, en lecture seule, pour l'horloge de la partie. Elle ne lit pas la mémoire du jeu et n'injecte rien. Les aides en jeu sont de simples fenêtres transparentes affichées par-dessus le jeu.
+Everything runs on your PC. The app talks only to Riot's official local APIs: the League client (LCU) for champion select, and the read-only Live Client Data API for the game clock. It does not read game memory or inject anything. The in-game helpers are ordinary transparent windows drawn over the game.
 
-## Installation
+## Install
 
-1. Télécharge **[League-Herald-Pilot-Setup.exe](https://github.com/lucbruno/league-herald-pilot-releases/releases/latest/download/League-Herald-Pilot-Setup.exe)** et lance-le.
-2. L'installateur n'est pas signé, donc Windows SmartScreen affiche « Windows a protégé votre PC ». Clique **Informations complémentaires → Exécuter quand même**.
-3. Pour les annonces vocales en français : installe la voix Windows française (Paramètres → Heure et langue → Langue et région → Ajouter Français, avec **Synthèse vocale** cochée).
+1. Download **[League-Herald-Pilot-Setup.exe](https://github.com/lucbruno/league-herald-pilot-releases/releases/latest/download/League-Herald-Pilot-Setup.exe)** and run it.
+2. The installer is not signed, so Windows SmartScreen shows "Windows protected your PC". Click **More info → Run anyway**.
+3. Optional, for voice announcements in French: install the Windows French voice (Settings → Time & language → Language & region → Add French, with **Text-to-speech** checked).
 
-L'application se met à jour toute seule quand une nouvelle version est publiée ici. Pour la désinstaller, passe par **Applications → Applications installées** dans Windows.
+The app updates itself when a new version is published here. To uninstall it, use Windows' **Apps → Installed apps**.
 
-## Utilisation
+## Use
 
-Lance l'application, puis le client League. Par défaut, la fenêtre se colle à droite du client et le suit quand tu le réduis ou le restaures.
+Start the app, then the League client. By default, the window docks to the right of the client and follows it when you minimize or restore it.
 
-Tout est désactivé par défaut, sauf les annonces vocales. Active ce que tu veux dans chaque onglet. Chaque changement est enregistré tout de suite.
+Everything is off by default except the voice announcements. Turn on what you want in each tab. A change is saved right away.
 
-**Boutons de la barre de titre :**
+**Title bar buttons:**
 
-| Bouton | Ce qu'il fait |
+| Button | What it does |
 |---|---|
-| **Stats** | Ouvre ou ferme le rapport de ta dernière partie (hors partie seulement). |
-| **Mon historique** | Ouvre ton historique de parties dans la fenêtre des stats. |
-| **Replay** | Ouvre la dernière vidéo enregistrée. |
-| **op.gg** | Ouvre la page op.gg de ta partie en cours dans le navigateur. Pas besoin de clé API. |
-| **Cloche** | Les problèmes récents, par exemple une page de runes qui n'a pas pu être importée. |
-| **Réduire** | Passe au widget réduit (voir plus bas). |
+| **Stats** | Opens or closes the report of your last game (out of game only). |
+| **My history** | Opens your game history in the stats window. |
+| **Replay** | Opens the last recorded video. |
+| **op.gg** | Opens your live game's op.gg page in the browser. No API key needed. |
+| **Bell** | Recent problems, for example a rune page that failed to import. |
+| **Collapse** | Switches to the mini widget (see below). |
 
-**Mode d'affichage :** les aides en jeu (tableau Tab, suivi des sorts, minuteurs, panneau des stats) ne s'affichent qu'en mode **Sans bordure** ou **Fenêtré**. En **Plein écran** exclusif, le jeu les recouvre. La voix et l'enregistrement marchent dans tous les modes.
+**Display mode:** the in-game helpers (Tab scoreboard, spell tracker, timers, stats panel) appear only in **Borderless** or **Windowed** mode. In exclusive **Fullscreen**, the game covers them. Voice and recording work in every mode.
 
-### Widget réduit
+### Mini widget
 
-<img src="docs/views/fr/mini.png" width="320" alt="Widget réduit : statut, rôle, pick et ban pendant la sélection des champions">
+<img src="docs/views/en/mini.png" width="320" alt="Mini widget: status, role, pick and ban during champion select">
 
-Le bouton réduire de la barre de titre transforme l'application en petit widget. Il affiche le statut (en attente, file trouvée, champ select, en partie), ton rôle, ton pick et ton ban, les LP de la session, et les boutons **Stats** et **Replay**. Les réglages se changent dans la grande fenêtre. Chaque mode garde sa propre taille de fenêtre.
+The collapse button in the title bar shrinks the app to a small widget. It shows the status (waiting, queue popped, champion select, in game), your role, pick and ban, the session's LP, and the **Stats** and **Replay** buttons. Settings are changed in the full window. Each mode remembers its own window size.
 
-### Sélection des champions : onglet Pick & Ban
+### Champion select: Pick & Ban tab
 
-#### Listes de picks et de bans
+#### Pick and ban lists
 
-Pour chaque rôle (Top, Jungle, Mid, ADC, Support), tu as une liste **Picks** et une liste **Bans**, par ordre de priorité. Tape un nom dans **Ajouter un champion…** pour en ajouter un. Glisse-dépose pour réordonner, et clique le ✕ pour en retirer un. Si ton premier choix est banni ou déjà pris, l'application passe au suivant.
+For each role (Top, Jungle, Mid, ADC, Support) you have a **Picks** list and a **Bans** list, in order of priority. Type a name in **Add a champion…** to add one. Drag and drop to reorder, and click the ✕ to remove one. If your first choice is banned or taken, the app moves on to the next one.
 
-Chaque pick a deux cases, **D** et **F**, pour ses sorts d'invocateur. Ils sont appliqués une seule fois, quand ce champion est sélectionné, et tu peux encore les changer dans le client ensuite. Une case vide ne touche pas à tes sorts. Si tu choisis le sort déjà présent dans l'autre case, les deux s'échangent.
+Each pick has two slots, **D** and **F**, for its summoner spells. They are applied once, when that champion is selected, and you can still change them in the client afterwards. An empty slot leaves your spells as they are. If you choose the spell already in the other slot, the two swap.
 
-Les onglets au-dessus des listes sont **Global**, **Solo/Duo**, **Flexible** et **Normale (draft)**. Dans une file qui a son onglet, ses listes passent en premier. Quand elles sont vides, ou que tous leurs champions sont pris ou bannis, les listes **Global** prennent le relais.
+The tabs above the lists are **Global**, **Solo/Duo**, **Flex** and **Normal Draft**. In a queue that has a tab, its lists are tried first. When they are empty, or all their champions are taken or banned, the **Global** lists take over.
 
-L'automatisation fonctionne en Solo/Duo, Flexible, Normale (draft) et en parties personnalisées. Elle ne s'active pas dans un salon League Classic, dont les champions forment une liste à part.
+Automation works in Solo/Duo, Flex, Normal Draft and custom games. It is not active in League Classic lobbies, whose champions use a different roster.
 
-#### Automatisations
+#### Automations
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Accepter la file automatiquement | Non | Accepte la fenêtre « Partie trouvée ». |
-| Accepter automatiquement les échanges d'ordre de pick | Non | Accepte les demandes d'échange d'ordre (1er pick, 2e pick…). Les échanges de rôle et de champion ne sont jamais acceptés automatiquement. |
-| Sélectionner ma page de runes selon le champion + rôle | Non | Une fois ton champion verrouillé, active ta page existante dont le nom contient le rôle et le champion (voir plus bas). |
-| ↳ Sans page correspondante : créer la page recommandée par Riot | Non | Si aucune page ne correspond, crée la page recommandée par Riot, nommée RÔLE + CHAMPION. Échoue si tous tes emplacements de pages sont pleins. |
-| ↳↳ Utiliser la page méta OP.GG plutôt que celle de Riot | Non | La page créée vient d'OP.GG. Si OP.GG n'est pas disponible, la page de Riot est utilisée. |
-| Proposer la page de runes méta (OP.GG) après le verrouillage | Non | Affiche la page d'OP.GG avec son taux de victoire et un bouton **Importer la page de runes**. |
-| Rang de référence (OP.GG) | Diamant+ | Le rang dont les statistiques OP.GG sont utilisées. |
-| Délai avant le pré-pick | 0 s | Attend ce temps après l'ouverture de la sélection avant de survoler ton pick. |
-| Verrouiller le pick à | 5 s restantes | Verrouille ton pick quand il reste ce temps. L'application ne verrouille jamais à moins de 3 s. |
-| Accepter la file à | 5 s restantes | Quand accepter la partie trouvée. |
-| Ban à | 5 s restantes | Quand verrouiller le ban. |
+| Auto-accept the queue | Off | Accepts the "Match found" pop-up. |
+| Auto-accept pick-order swap requests | Off | Accepts requests to swap pick order (1st pick, 2nd pick…). Lane swaps and champion trades are never answered automatically. |
+| Select my rune page from champion + role | Off | Once your champion is locked, activates your existing page whose name contains the role and the champion (see below). |
+| ↳ No matching page: create the page Riot recommends | Off | If no page matches, creates Riot's recommended page, named ROLE + CHAMPION. Fails if all your page slots are full. |
+| ↳↳ Use the OP.GG meta page instead of Riot's | Off | The created page comes from OP.GG. If OP.GG is not available, Riot's page is used. |
+| Propose the meta rune page (OP.GG) after lock-in | Off | Shows OP.GG's page with its win rate and an **Import rune page** button. |
+| Reference rank (OP.GG) | Diamond+ | The rank whose OP.GG statistics are used. |
+| Pre-pick delay | 0 s | Waits this long after champion select opens before hovering your pick. |
+| Lock the pick at | 5 s left | Locks your pick when this much time is left. The app never locks with less than 3 s left. |
+| Accept the queue at | 5 s left | When to accept the ready check. |
+| Ban at | 5 s left | When to lock the ban. |
 
-**Nommer ses pages de runes.** L'application cherche une page dont le nom contient le rôle et le champion, par exemple « MID VELKOZ » ou « Support Vel'Koz ». Mots de rôle reconnus : mid, jgl ou jungle, bot ou adc, supp ou support, top. Majuscules, accents et apostrophes sont ignorés. Si une seule page mentionne le champion, elle est choisie même sans rôle dans son nom. La page n'est appliquée qu'une fois : si tu en choisis une autre à la main ensuite, elle reste.
+**Rune page naming.** The app looks for a page whose name contains the role and the champion, for example "MID VELKOZ" or "Support Vel'Koz". Recognized role words: mid, jgl or jungle, bot or adc, supp or support, top. Case, accents and apostrophes are ignored. If only one page mentions the champion, it is chosen even without a role in its name. The page is applied once, so a page you select by hand afterwards stays selected.
 
-#### Conseils de matchup
+#### Matchup tips
 
-<img src="docs/views/fr/tips.png" alt="Conseils de matchup : ta voie, le jungler ennemi et les objectifs pendant la sélection des champions">
+<img src="docs/views/en/tips.png" alt="Matchup tips: your lane, the enemy jungler and the objectives during champion select">
 
-Quand les **Conseils de matchup** sont activés (dans l'onglet **Stats**), une carte au-dessus des listes montre ton matchup de voie, le jungler ennemi, ton jungler et les objectifs. Chaque partie se prépare dès que ses champions sont verrouillés, jamais sur un survol. Au début de la partie, les vrais rôles corrigent ceux qui avaient été devinés. Les mêmes conseils apparaissent dans le widget réduit et dans le panneau du raccourci en jeu. Tes propres stats viennent de ton historique sur ce PC. Faille de l'invocateur uniquement.
+When **Matchup tips** is on (in the **Stats** tab), a card above the lists shows your lane matchup, the enemy jungler, your jungler and the objectives. Each part is prepared once its champions are locked, never on a hover. When the game starts, the real roles correct the guessed ones. The same tips appear in the mini widget and in the hotkey panel in game. Your own stats come from your history on this PC. Summoner's Rift only.
 
-### Onglet Assistance vocale
+### Voice assistance tab
 
-<img src="docs/views/fr/voice.png" width="560" alt="Onglet Assistance vocale : volume, annonces personnalisées et objectifs">
+<img src="docs/views/en/voice.png" width="560" alt="Voice assistance tab: volume, custom announcements and objectives">
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Activer les annonces vocales | Oui | Active ou coupe toutes les annonces. |
-| Volume | 50 % | 50 % correspond au volume normal du système. Au-delà, la voix est amplifiée jusqu'à 10 fois, pour l'entendre par-dessus le jeu. **Tester** joue un exemple. |
-| Annoncer le début de partie | Oui | Parle au début de la partie. |
-| Annoncer à | 5 s | Temps de jeu de l'annonce de début de partie. |
-| Annonces personnalisées | 3 lignes | N'importe quelle phrase, lue à un temps de jeu en secondes. Les annonces des sbires sont déjà prêtes : 0:20, 0:30 et 0:55. **+ annonce** en ajoute une, ✕ en retire une. |
-| Annoncer les objectifs | Non | Annonce le crabe, les larves, le dragon, le héraut et le Nashor. Chacun peut être désactivé. |
-| Annoncer avant l'objectif | 45 s | Combien de temps avant l'apparition l'annonce est lue. |
+| Enable voice announcements | On | Turns every announcement on or off. |
+| Volume | 50 % | 50 % is your normal system volume. Above 50 %, the voice is amplified up to 10 times, so you can hear it over the game. **Test** plays a sample. |
+| Announce game start | On | Speaks when the game starts. |
+| Announce at | 5 s | Game time of the game start announcement. |
+| Custom announcements | 3 lines | Any line you want, spoken at a game time in seconds. Minion lines come preset: 0:20, 0:30 and 0:55. **+ announcement** adds one, ✕ removes one. |
+| Announce objectives | Off | Announces scuttle, void grubs, dragon, herald and Baron (Nashor). Each can be turned off. |
+| Announce before the objective | 45 s | How long before the spawn the announcement plays. |
 
-**Tes propres sons.** Chaque annonce a un emplacement ♫. Dépose un fichier audio dessus (wav, mp3, ogg…) pour remplacer la voix Windows sur cette ligne. Clique le ✕ du fichier pour revenir à la voix.
+**Your own sounds.** Every announcement has a ♫ spot. Drop an audio file on it (wav, mp3, ogg…) to replace the Windows voice for that line. Click ✕ on the file to go back to the voice.
 
-**Avancé : temps d'apparition.** Pour chaque objectif, tu peux changer la première apparition et la réapparition, en secondes de jeu. Le dragon et le Nashor sont réannoncés après chaque prise, grâce aux événements de la partie. Une réapparition à 0 veut dire première apparition seulement. Une fois l'âme du dragon prise, le dragon Ancestral passe automatiquement à 6 minutes. Si un patch change les temps, change-les ici.
+**Advanced: spawn times.** For each objective you can change the first spawn and the respawn time, in game seconds. Dragon and Baron are announced again after each kill, using the game's events. A respawn of 0 means the first spawn only. Once a team has the dragon soul, the Elder dragon automatically uses 6 minutes. If a patch changes the timers, change them here.
 
-| Objectif | Première apparition | Réapparition |
+| Objective | First spawn | Respawn |
 |---|---|---|
-| Crabe | 2:55 | aucune |
-| Larves | 8:00 | aucune |
+| Scuttle | 2:55 | none |
+| Void grubs | 8:00 | none |
 | Dragon | 5:00 | 5:00 |
-| Héraut | 15:00 | aucune |
-| Nashor | 20:00 | 6:00 |
+| Herald | 15:00 | none |
+| Baron | 20:00 | 6:00 |
 
-### En jeu : onglet Live
+### In game: Live tab
 
-<img src="docs/views/fr/live.png" width="560" alt="Onglet Live : session, écarts d'or, suivi des sorts ennemis et minuteurs">
+<img src="docs/views/en/live.png" width="560" alt="Live tab: session, gold diffs, enemy spell tracker and respawn timers">
 
-Le bloc **Session** en haut montre l'état du client et ta session Solo/Duo : LP par partie, série, tendance, LP jusqu'à la division suivante, winrate de la saison et pic de la session. Les boutons **op.gg** et **Voir les stats de la dernière partie** sont là aussi.
+The **Session** block at the top shows the client status and your Solo/Duo session: LP per game, streak, trend, LP to the next division, season winrate and the session's peak. The **op.gg** and **Show last game stats** buttons are also here.
 
-#### Écarts d'or sur le tableau des scores (Tab)
+#### Gold differences on the Tab scoreboard
 
-<img src="docs/views/game/tab.png" alt="Tableau des scores (Tab) en jeu : écart d'or sur chaque ligne et total d'équipe en haut, cooldowns des sorts ennemis (250, 251) sur les icônes du tableau">
+<img src="docs/views/game/tab.png" alt="Tab scoreboard in game: gold difference on each row and the team total on top, enemy spell cooldowns (250, 251) on the scoreboard icons">
 
-Pendant que tu maintiens **Tab**, l'application écrit l'écart d'or de chaque voie au milieu du tableau des scores : vert quand ton camp est devant, rouge quand c'est l'ennemi. L'écart est la valeur boutique des objets portés par chaque joueur, sans les consommables utilisés ni l'or non dépensé.
+While you hold **Tab**, the app writes the gold difference of each lane in the middle of the scoreboard: green when your side is ahead, red when the enemy is. The difference is the shop value of the items each player holds, without used consumables or unspent gold.
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Afficher les écarts d'or pendant que Tab est maintenu | Non | Active la fonction. |
-| Écart par voie | Oui | Un écart par ligne du tableau. |
-| Écart d'équipe | Oui | L'écart total, au-dessus de la première ligne. |
-| Première ligne du tableau (% hauteur) | 29,5 | Avancé. Position verticale de la première ligne. |
-| Espacement des lignes (% hauteur) | 6,9 | Avancé. Distance entre deux lignes. |
-| Écart d'équipe : position horizontale / verticale (%) | 50 / 22,5 | Avancé. Où se place le total d'équipe. |
-| Mode calibrage | Non | Avancé. Garde l'overlay affiché avec des lignes-guides, sans tenir Tab, pour ajuster les valeurs ci-dessus. |
+| Show gold diffs while Tab is held | Off | Turns the feature on. |
+| Per lane | On | One difference for each row of the scoreboard. |
+| Team diff | On | The total difference, above the first row. |
+| First scoreboard row (% height) | 29.5 | Advanced. Vertical position of the first row. |
+| Row spacing (% height) | 6.9 | Advanced. Distance between two rows. |
+| Team diff: horizontal / vertical position (%) | 50 / 22.5 | Advanced. Where the team total sits. |
+| Calibration mode | Off | Advanced. Keeps the overlay visible with guide lines, without holding Tab, so you can adjust the numbers above. |
 
-Les positions par défaut ont été mesurées en 1920×1080. Avec une autre résolution ou une autre taille de HUD, active le mode calibrage dans une partie d'entraînement et ajuste les deux valeurs en % jusqu'à ce que les nombres tombent sur les lignes.
+The default positions were measured at 1920×1080. At another resolution or HUD size, turn on calibration mode in a practice game and adjust the two % values until the numbers sit on the rows.
 
-#### Sorts d'invocateur ennemis
+#### Enemy summoner spells
 
-<img src="docs/views/game/widget.png" width="405" alt="Widget des sorts ennemis : les 5 ennemis avec leurs sorts d'invocateur et les décomptes en cours">
+<img src="docs/views/game/widget.png" width="405" alt="Enemy-spell widget: the 5 enemies with their summoner spells and running cooldowns">
 
-Un petit widget liste les 5 ennemis et leurs sorts d'invocateur.
+A small widget lists the 5 enemies and their summoner spells.
 
-- **Clic gauche** sur un sort : lance son vrai cooldown.
-- **Double-clic** pendant le décompte : retire 5 secondes.
-- **Clic droit** : le remet à zéro.
+- **Left-click** a spell: starts its real cooldown.
+- **Double-click** while it runs: removes 5 seconds.
+- **Right-click**: resets it.
 
-Le cooldown tient compte de la hâte des sorts d'invocateur. Les bottes de Lucidité sont lues dans les objets de l'ennemi au moment du clic. Cosmic Insight est lu grâce à ta clé API Riot si elle est renseignée. Sinon, l'application le suppose quand l'ennemi joue l'arbre Inspiration, et le point sur son icône le corrige d'un clic. Déplace le widget par son bandeau, redimensionne-le par le coin, et verrouille-le avec le cadenas.
+The cooldown takes summoner spell haste into account. Lucidity boots are read from the enemy's items when you click. Cosmic Insight is read through your Riot API key when one is set. Otherwise the app assumes it when the enemy runs the Inspiration tree, and the dot on their icon corrects it in one click. Drag the widget by its header, resize it from the corner, and lock it with the padlock.
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Afficher le widget des sorts ennemis en jeu | Non | Active le widget. |
-| Démarrer le décompte avec N secondes déjà écoulées | 0 s | Compense ton temps de réaction entre le sort et ton clic. |
-| Afficher le retour des Flash ennemis | Non | Une ligne sous le widget, par exemple « TOP 6:30, MID 10:20 », en temps de jeu, à recopier dans le chat. |
-| N'afficher le widget que lorsque Tab est enfoncé | Non | Cache le widget jusqu'à ce que tu tiennes Tab. Déverrouillé, il reste visible pour que tu puisses le déplacer. |
-| Afficher les décomptes sur le tableau des scores (Tab) | Oui | Les décomptes en cours apparaissent aussi par-dessus les vraies icônes de sorts du tableau. Cliquer un sort à cet endroit le lance aussi. |
-| Transparence du fond du widget | 10 % | 100 % n'affiche que les icônes. |
-| Décomptes sur Tab : positions | calibrées en 1080p | Avancé. Position horizontale côté bleu et côté rouge, première ligne, espacement des lignes, écart entre les deux sorts. |
-| Synchroniser les cooldowns ennemis avec les coéquipiers | Non | Tes coéquipiers qui utilisent l'application dans la même partie voient les décomptes que tu lances, et tu vois les leurs. L'appairage est automatique. Seuls les décomptes sont envoyés ; désactivé, rien n'est envoyé. |
+| Show the enemy-spell widget in game | Off | Turns the widget on. |
+| Start the countdown with N seconds already elapsed | 0 s | Covers your reaction time between the spell and your click. |
+| Show when enemy Flashes are back | Off | A line under the widget, for example "TOP 6:30, MID 10:20", in game time, to type in chat. |
+| Show the widget only while Tab is held | Off | Hides the widget until you hold Tab. Unlocked, it stays visible so you can move it. |
+| Mirror countdowns on the Tab scoreboard | On | Running timers also appear on top of the real spell icons of the scoreboard. Clicking a spell there starts it too. |
+| Widget background transparency | 10 % | 100 % shows the icons only. |
+| Tab countdowns: positions | calibrated at 1080p | Advanced. Horizontal position for blue side and for red side, first row, row spacing, and the gap between the two spells. |
+| Sync enemy cooldowns with teammates | Off | Teammates who run the app in the same game see the timers you start, and you see theirs. Pairing is automatic. Only the timers are sent; off means nothing is sent. |
 
-#### Minuteurs de réapparition
+#### Respawn timers
 
-<img src="docs/views/fr/respawn.png" width="300" alt="Widget des minuteurs : décomptes des inhibiteurs et des buffs">
+<img src="docs/views/en/respawn.png" width="300" alt="Respawn timer widget: inhibitor and buff countdowns">
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Afficher un widget des décomptes | Non | Quand un inhibiteur ou une tourelle du Nexus tombe, ou qu'une équipe prend le Nashor ou le dragon Ancestral, un décompte apparaît : inhibiteur 5:00, tourelle du Nexus 3:00, buff Nashor 3:00, buff Ancestral 2:30. Vert = ton camp, rouge = l'ennemi. |
-| Transparence du fond du widget | 10 % | Avancé. 100 % n'affiche que les décomptes. |
+| Show a timer widget | Off | When an inhibitor or a nexus turret falls, or a team takes Baron or the Elder dragon, a countdown appears: inhibitor 5:00, nexus turret 3:00, Baron buff 3:00, Elder buff 2:30. Green is your side, red is the enemy. |
+| Widget background transparency | 10 % | Advanced. 100 % shows the timers only. |
 
-### Onglet Stats
+### Stats tab
 
-<img src="docs/views/fr/stats.png" width="560" alt="Onglet Stats : historique des joueurs, rapport de fin de partie, conseils, scouting et apparence">
+<img src="docs/views/en/stats.png" width="560" alt="Stats tab: player history, post-game report, matchup tips, scouting and panel look">
 
-Le tableau des joueurs et le rapport de fin de partie ont besoin d'une **clé API Riot**. Elle est gratuite ; voir [Réglages](#réglages).
+The scouting table and the post-game report need a **Riot API key**. It is free; see [Settings](#settings).
 
-#### Historique des joueurs
+#### Player history
 
-Tes parties enregistrées s'affichent d'abord. Cherche un joueur croisé dans une partie enregistrée, puis ouvre une de ses parties dans la fenêtre des stats, de son point de vue. **Cette saison avec toi** montre ton bilan avec et contre ce joueur depuis le 1er janvier. Rien n'est redemandé à Riot : seules les parties déjà sur ton PC sont utilisées.
+Your recorded games show first. Search for a player you met in a recorded game, then open one of their games in the stats window from their point of view. **This season with you** shows your record with and against that player since January 1. Nothing is requested again from Riot: only games already on your PC are used.
 
-#### Rapport de fin de partie
+#### Post-game report
 
-<img src="docs/views/fr/postgame.png" alt="Rapport de fin de partie : tableau des scores, dégâts, courbe d'avance en or et objets achetés">
+<img src="docs/views/en/postgame.png" alt="Post-game report: scoreboard, damage, gold lead chart and item timeline">
 
-Riot publie ses statistiques 1 à 2 minutes après la fin de la partie. Le rapport montre alors la participation aux kills, la répartition des dégâts, la vision, l'avance en or au fil du temps, les achats de chaque joueur et de courtes étiquettes. Ouvre-le avec le bouton **Stats**.
+About 1 to 2 minutes after the game ends, Riot publishes its statistics. The report then shows kill participation, damage breakdown, vision, the gold lead over time, each player's item timeline and short tags. Open it with the **Stats** button.
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Analyser la dernière partie | Non | Récupère et garde le rapport de ta dernière partie. |
-| Ouvrir le rapport automatiquement à la fin de la partie | Non | Ne s'ouvre jamais pendant la sélection des champions ni en partie. |
-| Désigner le meilleur et le pire joueur de la partie | Non | Une étiquette pour rire, sur le joueur le mieux et le moins bien noté. |
-| Afficher la note de chaque joueur | Non | Une note relative au rôle sur chaque ligne : 100 = une partie moyenne. |
-| Équipes dans le rapport de fin de partie | Classique | Classique (même sens), miroir avec les champions sur les bords, ou miroir avec les champions au centre. |
+| Analyze the last game | Off | Fetches and keeps the report of your last game. |
+| Open the report automatically when the game ends | Off | Never opens during champion select or a game. |
+| Name the best and worst player of the game | Off | A joke label for the best and worst rated player. |
+| Show every player's rating | Off | A role-relative rating on each row: 100 is an average game. |
+| Teams in the post-game report | Classic | Classic (same direction), mirrored with champions on the edges, or mirrored with champions in the center. |
 
-#### Conseils de matchup
+#### Matchup tips
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Conseils de matchup | Non | Ta voie, le jungler ennemi et les objectifs, pendant la sélection et dans le panneau du raccourci. |
-| Utiliser le serveur | Non | Ajoute les données Master+ : matchups, builds, picks et bans suggérés pour ton rôle. Demande un compte connecté. Seuls les champions, les rôles, la file et la langue sont envoyés, jamais ton Riot ID. |
-| Mes stats : parties classées uniquement | Non | Tes propres chiffres ne comptent que les parties classées. |
+| Matchup tips | Off | Your lane, the enemy jungler and the objectives, in champion select and in the hotkey panel. |
+| Use the server | Off | Adds Master+ data: matchups, builds, suggested picks and bans for your role. Needs a signed-in account. Only champions, roles, queue and language are sent, never your Riot ID. |
+| My stats: ranked games only | Off | Your own numbers count ranked games only. |
 
-#### En partie : tableau des joueurs (scouting)
+#### In game: player table (scouting)
 
-<img src="docs/views/game/scout.png" alt="Tableau des joueurs en partie : rang, winrate, parties récentes et badges des 10 joueurs">
+<img src="docs/views/game/scout.png" alt="Player table in game: rank, winrate, recent games and badges for the 10 players">
 
-Au début de la partie, l'application cherche les 10 joueurs : rang, winrate, parties récentes, et des badges comme SMURF, série de victoires ou de défaites, AUTOFILL (hors de son rôle principal) et son bilan sur le champion joué. Elle montre aussi si tu as récemment joué avec ou contre chaque joueur. Avec une clé personnelle, le tableau se remplit en 1 à 2 minutes : les rangs d'abord, puis les parties récentes.
+At game start, the app looks up the 10 players: rank, winrate, recent games, and badges such as SMURF, win or loss streak, AUTOFILL (off their main role) and their record on the current champion. It also shows whether you have played with or against each player recently. With a personal key, the table fills in 1 to 2 minutes: ranks first, then recent games.
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Scouter les 10 joueurs en début de partie | Non | Active le scouting. |
-| Raccourci en jeu : afficher/masquer le panneau des stats | Non | Permet d'ouvrir le tableau en jeu. |
-| Raccourci du panneau | Ctrl+X | Clique le champ et appuie sur une combinaison de touches. Le raccourci ne marche qu'en partie. |
-| Champions dans le panneau | Sur les bords | Sur les bords comme Tab, ou au centre avec les stats vers l'extérieur. |
-| Sans clé valide : ouvrir op.gg automatiquement en début de partie | Non | Une solution de repli sans clé Riot. |
-| Afficher les rangs des joueurs sur le Tab | Non | Un badge de rang à côté de chaque nom sur Tab. Ses deux positions horizontales sont dans Avancé. |
+| Scout the 10 players at game start | Off | Turns scouting on. |
+| In-game hotkey: show/hide the stats panel | Off | Lets you open the table in game. |
+| Panel hotkey | Ctrl+X | Click the field and press a key combination. The hotkey works only in game. |
+| Champions in the panel | On the edges | On the edges like Tab, or in the center with the stats outward. |
+| No valid key: open op.gg automatically at game start | Off | A fallback when no Riot key is set. |
+| Show player ranks on the Tab scoreboard | Off | A rank badge next to each name on Tab. Its two horizontal positions are under Advanced. |
 
-#### Apparence du panneau de stats
+#### Stats panel look
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Ouvrir le panneau de stats sur le second écran | Non | En partie, il s'ouvre sur l'écran qui n'affiche pas le jeu. |
-| Thème du panneau de stats | Sombre | Sombre ou clair. |
-| Opacité du panneau des stats | 90 % | Plus bas, on voit davantage le jeu derrière. |
+| Open the stats panel on the second monitor | Off | In game, it opens on the monitor that does not show the game. |
+| Stats panel theme | Dark | Dark or light. |
+| Stats panel opacity | 90 % | Lower shows more of the game behind it. |
 
-Le panneau se déplace par son bandeau et se redimensionne par son coin ; il garde sa taille et sa position. **Échap** le ferme.
+You can move the panel by its header and resize it from its corner; it remembers its size and position. **Esc** closes it.
 
-### Onglet Enregistrement
+### Recording tab
 
-<img src="docs/views/fr/recording.png" width="560" alt="Onglet Enregistrement : dossier, nombre de vidéos, micro, chapitres et qualité">
+<img src="docs/views/en/recording.png" width="560" alt="Recording tab: folder, retention, microphone, chapters and quality">
 
-Une fois activé, chaque partie est enregistrée du chargement à la fin : l'écran du jeu, le son du PC (jeu, Discord…) et ton micro. Les événements cochés deviennent des chapitres dans le fichier vidéo ; tu peux sauter dessus dans VLC. Le fichier s'appelle « joueur - champion VS adversaire ».
+When it is on, every game is recorded from the loading screen to the end: the game's monitor, your PC audio (game, Discord…) and your microphone. The events you check become chapters inside the video file; you can jump to them in VLC. The file name is "player - champion VS opponent".
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Enregistrer automatiquement chaque partie | Non | Active l'enregistrement. |
-| Dossier des vidéos | Vidéos\League Herald Pilot | **Choisir…** le change, **Ouvrir le dossier** l'ouvre. |
-| Nombre maximum de vidéos conservées | 20 | Au-delà, les plus anciennes sont supprimées. 0 les garde toutes. |
-| Enregistrer aussi mon micro | Oui | Ajoute ton micro. |
-| Écran à enregistrer | Auto | Auto prend l'écran où se trouve le jeu. |
-| Chapitres | tous cochés | Mes kills, mes morts, mes assists, objectifs (drake, Nashor, héraut, larves), tourelles, inhibiteurs, multikills et aces. |
-| Placer les chapitres N secondes avant l'événement | 0 s | Sauter sur un chapitre tombe alors juste avant l'action. 60 s au maximum. |
-| Source du son du PC | Sortie par défaut | **Sortie par défaut** suit le périphérique Windows par défaut. Choisir un périphérique précis l'enregistre directement, sur une piste séparée calée sur la vidéo. |
-| Micro à enregistrer | Périphérique par défaut | Choisis un micro. **Actualiser les périphériques** recharge les listes. |
-| Volume enregistré du micro | 100 % | Niveau du micro dans le mix, jusqu'à 1000 %. Un gain très élevé peut saturer. |
-| Images par seconde | 60 | Avancé. 30 ou 60. |
-| Résolution | 1080p | Avancé. Native, 1080p ou 720p. |
-| Débit vidéo à 1080p30 | 8 Mbps | Avancé. Ajusté à la vraie résolution et aux images par seconde : 8 Mbps deviennent environ 16 Mbps en 1080p60. |
-| Démarrer N secondes après l'apparition du jeu | 5 s | Avancé. Évite le bureau au début. |
-| Volume enregistré du son du PC | 100 % | Avancé, périphérique précis seulement. Ce mode capte le son après le volume Windows, souvent bas. |
-| Décalage son du PC / vidéo | 0 ms | Avancé, périphérique précis seulement. Positif retarde le son, négatif l'avance. |
+| Automatically record every game | Off | Turns recording on. |
+| Videos folder | Videos\League Herald Pilot | **Choose…** changes it, **Open folder** opens it. |
+| Maximum videos kept | 20 | The oldest videos are deleted beyond this number. 0 keeps them all. |
+| Also record my microphone | On | Adds your mic. |
+| Monitor to record | Auto | Auto picks the monitor with the game window. |
+| Chapters | all on | My kills, my deaths, my assists, objectives (dragon, Baron, herald, grubs), turrets, inhibitors, multikills and aces. |
+| Place chapters N seconds before the event | 0 s | Jumping to a chapter then lands just before the action. Maximum 60 s. |
+| PC audio source | Default output | **Default output** follows Windows' default device. Choosing a specific device records that device directly, as a separate track aligned to the video. |
+| Microphone to record | Default device | Choose a microphone. **Refresh devices** reloads the lists. |
+| Recorded microphone volume | 100 % | Mic level in the mix, up to 1000 %. Very high values can clip. |
+| Frames per second | 60 | Advanced. 30 or 60. |
+| Resolution | 1080p | Advanced. Native, 1080p or 720p. |
+| Video bitrate at 1080p30 | 8 Mbps | Advanced. Scaled to the real resolution and frame rate: 8 Mbps becomes about 16 Mbps at 1080p60. |
+| Start N seconds after the game window appears | 5 s | Advanced. Skips the desktop at the start. |
+| Recorded PC-audio volume | 100 % | Advanced, specific device only. A specific device is captured after the Windows volume, which is often low. |
+| PC-audio / video offset | 0 ms | Advanced, specific device only. Positive delays the audio, negative brings it earlier. |
 
-La vidéo contient une piste **Mix** (son du PC plus micro), et aussi les pistes brutes **System** et **Mic** pour le montage. **Clip test (10 s)** enregistre 10 secondes de ton bureau pour vérifier tes réglages. **Ouvrir la dernière vidéo** ouvre le dernier fichier.
+The video has a **Mix** track (PC audio plus mic), and also the raw **System** and **Mic** tracks for editing. **Test clip (10 s)** records 10 seconds of your desktop to check your settings. **Open last video** opens the latest file.
 
-### Réglages
+### Settings
 
-<img src="docs/views/fr/settings.png" width="560" alt="Onglet Réglages : langue, démarrage, clé API Riot, compte et export">
+<img src="docs/views/en/settings.png" width="560" alt="Settings tab: language, startup, Riot API key, account and export">
 
-| Option | Défaut | Ce qu'elle fait |
+| Option | Default | What it does |
 |---|---|---|
-| Langue | Français | Français ou anglais, pour toute l'application et la voix. |
-| Coller la fenêtre à droite du client League | Oui | Suit aussi réduire et restaurer. |
-| Démarrer avec Windows | Non | L'application tourne en arrière-plan et sa fenêtre s'ouvre et se ferme avec le client League. |
-| Mode widget réduit | Non | Comme le bouton réduire de la barre de titre. |
-| Clé API Riot | vide | Nécessaire pour le scouting et le rapport de fin de partie. **Tester la clé** la vérifie. Stockée uniquement sur ce PC. |
-| Compte | déconnecté | Facultatif et sur invitation : garde ton historique et tes réglages sur le serveur, pour qu'un nouveau PC les récupère. Déconnecté, tout reste sur ce PC. |
-| Synchroniser ma clé Riot avec mon compte | Non | Stocke la clé chiffrée sur le serveur, pour tes autres PC. |
-| Exporter… / Importer… | | Un seul fichier avec tous tes réglages et tes sons, pour les transférer sur un autre PC. Il contient ta clé Riot : ne le partage pas. À l'import, le dossier d'enregistrement, l'écran, le micro et la source audio de ce PC sont conservés. |
-| Vérifier les mises à jour | | Les mises à jour s'installent toutes seules ; ce bouton vérifie tout de suite. |
+| Language | Français | French or English, for the whole app and the voice. |
+| Dock the window to the right of the League client | On | Also follows minimize and restore. |
+| Start with Windows | Off | The app runs in the background and its window opens and closes with the League client. |
+| Mini widget mode | Off | Same as the collapse button in the title bar. |
+| Riot API key | empty | Needed for scouting and the post-game report. **Test key** checks it. Stored on this PC only. |
+| Account | signed out | Optional and invite-only: keeps your game history and settings on the server, so a new PC gets them back. Signed out, everything stays on this PC. |
+| Sync my Riot key with my account | Off | Stores the key encrypted on the server, for your other PCs. |
+| Export… / Import… | | One file with all your settings and custom sounds, to move them to another PC. It contains your Riot key, so do not share it. On import, this PC's recording folder, monitor, mic and audio source are kept. |
+| Check for updates | | Updates install automatically; this button checks now. |
 
-**Obtenir une clé API Riot.** Va sur [developer.riotgames.com](https://developer.riotgames.com) et connecte-toi avec ton compte Riot. Le tableau de bord donne une **Development API Key** qui expire toutes les 24 heures. Pour une clé qui n'expire pas, choisis **Register Product → Personal API Key**. Colle la clé dans Réglages et clique **Tester la clé**.
+**Get a Riot API key.** Go to [developer.riotgames.com](https://developer.riotgames.com) and sign in with your Riot account. The dashboard gives a **Development API Key** that expires every 24 hours. For a key that does not expire, choose **Register Product → Personal API Key**. Paste the key in Settings and click **Test key**.
 
-## Dépannage
+## Troubleshooting
 
-| Problème | Solution |
+| Problem | Fix |
 |---|---|
-| Les overlays ne s'affichent pas en jeu | Passe le jeu en **Sans bordure** ou **Fenêtré**. Le Plein écran exclusif les cache. |
-| Les écarts d'or ou les décomptes ne tombent pas sur les lignes du tableau | Utilise le mode calibrage (onglet Live → Positionnement) et ajuste les valeurs en % pour ta résolution. |
-| La voix parle anglais alors que l'application est en français | Installe la voix Windows française (voir [Installation](#installation)). |
-| Le tableau des joueurs reste vide | Vérifie la clé avec **Tester la clé**. Une clé de développement expire après 24 heures. |
-| La page de runes n'est pas sélectionnée | Renomme la page avec le rôle et le champion, par exemple « MID AHRI ». |
+| The overlays do not show in game | Set the game to **Borderless** or **Windowed**. Exclusive Fullscreen hides them. |
+| Gold diffs or spell timers are not on the scoreboard rows | Use calibration mode (Live tab → Positioning) and adjust the % values for your resolution. |
+| The voice is in English while the app is in French | Install the Windows French voice (see [Install](#install)). |
+| The scouting table stays empty | Check the key with **Test key**. A development key expires after 24 hours. |
+| The rune page is not selected | Rename the page with the role and the champion, for example "MID AHRI". |
 
-*Ce dépôt ne contient que les versions publiées ; le code source est privé. League Herald Pilot n'est pas approuvé par Riot Games et ne reflète pas les opinions de Riot Games ni de quiconque officiellement impliqué dans la production ou la gestion de League of Legends.*
+*This repository contains only the published versions; the source code is private. League Herald Pilot is not endorsed by Riot Games and does not reflect the views of Riot Games or anyone officially involved in producing or managing League of Legends.*
